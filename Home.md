@@ -5,6 +5,8 @@
 * app-emulation/virtualbox-4.3.12 - seems to work
 * app-office/libreoffice-4.2.5.2 - seems to work
 * dev-lang/python-3.3.5:3.3 - [fails to build](https://gist.github.com/hasufell/2c6f66ed0bb4c4f55b14)
+* dev-lang/ruby-1.9.3_p484 - [fails to build](https://gist.github.com/hasufell/b1c6a3554150dcb1f287)
+* dev-lang/ruby-2.0.0_p353:2.0 - [fails to build](https://gist.github.com/hasufell/8d3b49fe1e87d043fc3e)
 * dev-perl/Net-SSLeay-1.550 [fails to build](https://gist.github.com/hasufell/c6630491dd76edbecc00)
 * dev-vcs/git-2.0.0-r1 - seems to work
 * net-libs/gloox-1.0.9 [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb)
