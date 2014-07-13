@@ -1,3 +1,5 @@
+# LibreSSL compatibility
+
 * app-arch/libarchive - seems to work
 * net-misc/wget - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
 * net-misc/openssh - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
