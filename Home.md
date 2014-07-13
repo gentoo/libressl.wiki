@@ -1,6 +1,7 @@
 # LibreSSL compatibility
 
 * app-arch/libarchive-3.1.2-r1 - seems to work
+* app-crypt/qca-ossl-2.0.0_beta3-r2 - [fails to build](https://gist.github.com/hasufell/b9f86648178e2609be62)
 * app-emulation/virtualbox-4.3.12 - seems to work
 * app-office/libreoffice-4.2.5.2 - seems to work
 * dev-lang/python-3.3.5:3.3 - [fails to build](https://gist.github.com/hasufell/2c6f66ed0bb4c4f55b14)
@@ -8,6 +9,6 @@
 * dev-vcs/git-2.0.0-r1 - seems to work
 * net-libs/gloox-1.0.9 [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb)
 * net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
-* net-misc/tor-0.2.5.5_alpha [fails to build] (https://gist.github.com/hasufell/efe7695ebde15bf060fe)
+* net-misc/tor-0.2.5.5_alpha - [fails to build] (https://gist.github.com/hasufell/efe7695ebde15bf060fe)
 * net-misc/wget-1.14 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
 * sci-mathematics/rstudio-0.98.490 - seems to work
