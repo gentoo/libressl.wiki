@@ -10,15 +10,27 @@
 * app-forensics/afflib-3.7.4 - [fails to build](https://gist.github.com/hasufell/7ccce0de54ed151f1e65)
 * app-office/libreoffice-4.2.5.2 - seems to work
 * dev-db/mysql-5.1.70 - seems to work
+* dev-db/postgresql-base-9.3.3 - seems to work
+* dev-games/libggz-0.0.14.1 - seems to work
+* dev-lang/erlang-15.2.3.1 - seems to work
 * dev-lang/python-2.7.6:2.7 - [fails to build](https://gist.github.com/hasufell/a0e92c70f8e68365b2f7)
 * dev-lang/python-3.2.5-r3:3.2 - [fails to build](https://gist.github.com/hasufell/99f7555fbd40638b4db2)
 * dev-lang/python-3.3.5:3.3 - [fails to build](https://gist.github.com/hasufell/2c6f66ed0bb4c4f55b14)
 * dev-lang/python-3.4.1 - [fails to build](https://gist.github.com/hasufell/d5cbe77899d2a79f9cd6)
 * dev-lang/ruby-1.9.3_p484 - [fails to build](https://gist.github.com/hasufell/b1c6a3554150dcb1f287)
 * dev-lang/ruby-2.0.0_p353:2.0 - [fails to build](https://gist.github.com/hasufell/8d3b49fe1e87d043fc3e)
+* dev-libs/libevent-2.0.21 - seems to work
+* dev-libs/libgit2-0.20.0-r1 - seems to work
+* dev-libs/poco-1.4.6_p1 - seems to work
+* dev-lua/luvit - seems to work
 * dev-perl/Net-SSLeay-1.550 [fails to build](https://gist.github.com/hasufell/c6630491dd76edbecc00)
 * dev-python/pyopenssl-0.13.1 - seems to work, [compiler warnings](https://gist.github.com/hasufell/3301d5e70cd82dd7ad3c)
+* dev-qt/qtcore-4.8.5-r1 - seems to work
 * dev-vcs/git-2.0.0-r1 - seems to work
+* games-puzzle/meandmyshadow-0.4 - seems to work
+* gnome-base/gnome-vfs-2.24.4-r1 - seems to work
+* mail-filter/imapfilter-2.5.6 - seems to work
+* mail-mta/ssmtp-2.64-r2 - seems to work
 * net-libs/gloox-1.0.9 [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb)
 * net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
 * net-misc/tor-0.2.5.5_alpha - [fails to build] (https://gist.github.com/hasufell/efe7695ebde15bf060fe)
