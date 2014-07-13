@@ -21,3 +21,4 @@
 * sci-mathematics/rstudio-0.98.490 - seems to work
 * www-client/elinks-0.12_pre6 - [fails to build](https://gist.github.com/hasufell/3294808e2692091c3b2a)
 * www-client/links-2.8-r1 - [fails to build](https://gist.github.com/hasufell/2bbcb9705104c35e1149)
+* www-servers/apache-2.2.27 - [fails to build](https://gist.github.com/hasufell/f89d511e6ea6e8971940)
