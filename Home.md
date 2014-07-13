@@ -13,6 +13,7 @@
 * dev-lang/ruby-1.9.3_p484 - [fails to build](https://gist.github.com/hasufell/b1c6a3554150dcb1f287)
 * dev-lang/ruby-2.0.0_p353:2.0 - [fails to build](https://gist.github.com/hasufell/8d3b49fe1e87d043fc3e)
 * dev-perl/Net-SSLeay-1.550 [fails to build](https://gist.github.com/hasufell/c6630491dd76edbecc00)
+* dev-python/pyopenssl-0.13.1 - seems to work, [compiler warnings](https://gist.github.com/hasufell/3301d5e70cd82dd7ad3c)
 * dev-vcs/git-2.0.0-r1 - seems to work
 * net-libs/gloox-1.0.9 [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb)
 * net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
