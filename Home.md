@@ -31,6 +31,12 @@
 * gnome-base/gnome-vfs-2.24.4-r1 - seems to work
 * mail-filter/imapfilter-2.5.6 - seems to work
 * mail-mta/ssmtp-2.64-r2 - seems to work
+* media-libs/openimageio-1.3.5 - seems to work
+* media-libs/opusfile-0.4 - seems to work
+* media-sound/mumble-1.2.6 - seems to work
+* media-sound/umurmur-0.2.14 - seems to work
+* net-analyzer/nmap-6.25 - seems to work
+* net-analyzer/tcpdump-4.5.1-r1 - seems to work
 * net-libs/gloox-1.0.9 [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb)
 * net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
 * net-misc/tor-0.2.5.5_alpha - [fails to build] (https://gist.github.com/hasufell/efe7695ebde15bf060fe)
