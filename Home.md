@@ -1,7 +1,8 @@
 # LibreSSL compatibility
 
-* app-arch/libarchive - seems to work
-* net-misc/wget - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
-* net-misc/openssh - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
-* git - seems to work
-* python - [fails to build](https://gist.github.com/hasufell/2c6f66ed0bb4c4f55b14)
+* app-arch/libarchive-3.1.2-r1 - seems to work
+* net-misc/wget-1.14 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
+* net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
+* dev-vcs/git-2.0.0-r1 - seems to work
+* dev-lang/python-3.3.5:3.3 - [fails to build](https://gist.github.com/hasufell/2c6f66ed0bb4c4f55b14)
+* app-emulation/virtualbox-4.3.12 - seems to work
