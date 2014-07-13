@@ -4,6 +4,7 @@
 * app-crypt/mit-krb5-1.11.4 - [fails to build](https://gist.github.com/hasufell/98f17e202cb835a898bd)
 * app-crypt/qca-ossl-2.0.0_beta3-r2 - [fails to build](https://gist.github.com/hasufell/b9f86648178e2609be62)
 * app-emulation/virtualbox-4.3.12 - seems to work
+* app-forensics/afflib-3.7.4 - [fails to build](https://gist.github.com/hasufell/7ccce0de54ed151f1e65)
 * app-office/libreoffice-4.2.5.2 - seems to work
 * dev-lang/python-2.7.6:2.7 - [fails to build](https://gist.github.com/hasufell/a0e92c70f8e68365b2f7)
 * dev-lang/python-3.3.5:3.3 - [fails to build](https://gist.github.com/hasufell/2c6f66ed0bb4c4f55b14)
