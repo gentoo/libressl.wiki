@@ -22,7 +22,7 @@
 * dev-libs/libevent-2.0.21 - seems to work
 * dev-libs/libgit2-0.20.0-r1 - seems to work
 * dev-libs/poco-1.4.6_p1 - seems to work
-* dev-lua/luvit - seems to work
+* dev-lua/luvit-9999 - seems to work
 * dev-perl/Net-SSLeay-1.550 [fails to build](https://gist.github.com/hasufell/c6630491dd76edbecc00)
 * dev-python/pyopenssl-0.13.1 - seems to work, [compiler warnings](https://gist.github.com/hasufell/3301d5e70cd82dd7ad3c)
 * dev-qt/qtcore-4.8.5-r1 - seems to work
@@ -37,11 +37,27 @@
 * media-sound/umurmur-0.2.14 - seems to work
 * net-analyzer/nmap-6.25 - seems to work
 * net-analyzer/tcpdump-4.5.1-r1 - seems to work
+* net-analyzer/tcpflow-1.4.4_p2 - seems to work
+* net-dns/bind-tools-9.9.4 - seems to work
+* net-im/jabberd2-2.3.2 - seems to work
+* net-irc/hexchat-9999 - seems to work
 * net-libs/gloox-1.0.9 [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb)
+* net-libs/libssh-0.6.3 - seems to work
+* net-libs/libssh2-1.4.3 - seems to work
+* net-libs/libvncserver-0.9.9-r1 - seems to work
+* net-libs/neon-0.30.0 - seems to work
+* net-libs/serf-1.3.4 - seems to work
+* net-misc/iputils-20121221 - seems to work
+* net-misc/openconnect-5.99-r1 - seems to work
 * net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
 * net-misc/tor-0.2.5.5_alpha - [fails to build] (https://gist.github.com/hasufell/efe7695ebde15bf060fe)
 * net-misc/wget-1.14 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
+* net-nds/openldap-2.4.35-r1 - seems to work
+* net-p2p/retroshare-0.5.5c - seems to work
+* net-p2p/transmission-2.82-r3 - seems to work
 * sci-mathematics/rstudio-0.98.490 - seems to work
 * www-client/elinks-0.12_pre6 - [fails to build](https://gist.github.com/hasufell/3294808e2692091c3b2a)
 * www-client/links-2.8-r1 - [fails to build](https://gist.github.com/hasufell/2bbcb9705104c35e1149)
 * www-servers/apache-2.2.27 - [fails to build](https://gist.github.com/hasufell/f89d511e6ea6e8971940)
+* x11-base/xorg-server-1.15.0 - seems to work
+* x11-misc/x11vnc-0.9.13-r1 - seems to work
