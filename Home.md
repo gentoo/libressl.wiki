@@ -9,6 +9,7 @@
 * dev-lang/python-2.7.6:2.7 - [fails to build](https://gist.github.com/hasufell/a0e92c70f8e68365b2f7)
 * dev-lang/python-3.2.5-r3:3.2 - [fails to build](https://gist.github.com/hasufell/99f7555fbd40638b4db2)
 * dev-lang/python-3.3.5:3.3 - [fails to build](https://gist.github.com/hasufell/2c6f66ed0bb4c4f55b14)
+* dev-lang/python-3.4.1 - [fails to build](https://gist.github.com/hasufell/d5cbe77899d2a79f9cd6)
 * dev-lang/ruby-1.9.3_p484 - [fails to build](https://gist.github.com/hasufell/b1c6a3554150dcb1f287)
 * dev-lang/ruby-2.0.0_p353:2.0 - [fails to build](https://gist.github.com/hasufell/8d3b49fe1e87d043fc3e)
 * dev-perl/Net-SSLeay-1.550 [fails to build](https://gist.github.com/hasufell/c6630491dd76edbecc00)
