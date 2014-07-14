@@ -56,8 +56,15 @@
 * net-p2p/retroshare-0.5.5c - seems to work
 * net-p2p/transmission-2.82-r3 - seems to work
 * sci-mathematics/rstudio-0.98.490 - seems to work
+* www-client/dillo-3.0.4 - seems to work
 * www-client/elinks-0.12_pre6 - [fails to build](https://gist.github.com/hasufell/3294808e2692091c3b2a)
+* www-client/httrack-3.48.13 - [fails to build](https://gist.github.com/hasufell/6460e61fdb6519b5c6df)
+* www-client/jd-2.8.5_p120826 - seems to work
 * www-client/links-2.8-r1 - [fails to build](https://gist.github.com/hasufell/2bbcb9705104c35e1149)
+* www-client/lynx-2.8.8_p2 - seems to work
+* www-client/qupzilla-1.6.6 - seems to work
+* www-client/w3m-0.5.3-r5 - [fails to build](https://gist.github.com/hasufell/79d7b46da5b247be7a1f)
+* www-client/w3mmee-0.3.2_p24-r7 - [fails to build](https://gist.github.com/hasufell/c41ec8ab63965f295c25)
 * www-servers/apache-2.2.27 - [fails to build](https://gist.github.com/hasufell/f89d511e6ea6e8971940)
 * x11-base/xorg-server-1.15.0 - seems to work
 * x11-misc/x11vnc-0.9.13-r1 - seems to work
