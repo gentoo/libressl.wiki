@@ -1,4 +1,4 @@
-# LibreSSL compatibility
+# LibreSSL-2.0.1 compatibility
 
 * app-admin/apache-tools-2.2.27 - seems to work
 * app-admin/syslog-ng-3.4.7 - seems to work
