@@ -66,5 +66,6 @@
 * www-client/w3m-0.5.3-r5 - [fails to build](https://gist.github.com/hasufell/79d7b46da5b247be7a1f)
 * www-client/w3mmee-0.3.2_p24-r7 - [fails to build](https://gist.github.com/hasufell/c41ec8ab63965f295c25)
 * www-servers/apache-2.2.27 - [fails to build](https://gist.github.com/hasufell/f89d511e6ea6e8971940)
+* www-servers/lighttpd-1.4.35 - seems to work
 * x11-base/xorg-server-1.15.0 - seems to work
 * x11-misc/x11vnc-0.9.13-r1 - seems to work
