@@ -31,6 +31,7 @@
 * gnome-base/gnome-vfs-2.24.4-r1 - seems to work
 * mail-filter/imapfilter-2.5.6 - seems to work
 * mail-mta/ssmtp-2.64-r2 - seems to work
+* mail-mta/exim-4.83_rc3 - seems to work
 * media-libs/openimageio-1.3.5 - seems to work
 * media-libs/opusfile-0.4 - seems to work
 * media-sound/mumble-1.2.6 - seems to work
@@ -50,6 +51,7 @@
 * net-misc/iputils-20121221 - seems to work
 * net-misc/openconnect-5.99-r1 - seems to work
 * net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
+* net-misc/openvpn-2.3.4-r1 - seems to work
 * net-misc/tor-0.2.5.5_alpha - [fails to build] (https://gist.github.com/hasufell/efe7695ebde15bf060fe)
 * net-misc/wget-1.14 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
 * net-nds/openldap-2.4.35-r1 - seems to work
@@ -66,6 +68,6 @@
 * www-client/w3m-0.5.3-r5 - [fails to build](https://gist.github.com/hasufell/79d7b46da5b247be7a1f)
 * www-client/w3mmee-0.3.2_p24-r7 - [fails to build](https://gist.github.com/hasufell/c41ec8ab63965f295c25)
 * www-servers/apache-2.2.27 - [fails to build](https://gist.github.com/hasufell/f89d511e6ea6e8971940)
-* www-servers/lighttpd-1.4.35 - seems to work
+* www-servers/lighttpd-1.4.35 - works (tested using SSL/TLS)
 * x11-base/xorg-server-1.15.0 - seems to work
 * x11-misc/x11vnc-0.9.13-r1 - seems to work
