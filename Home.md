@@ -58,6 +58,8 @@
 * net-p2p/retroshare-0.5.5c - seems to work
 * net-p2p/transmission-2.82-r3 - seems to work
 * sci-mathematics/rstudio-0.98.490 - seems to work
+* sys-lib/uclibc - patch upstream to make it work: http://lists.uclibc.org/pipermail/uclibc/2014-July/048406.html
+* sys-lib/musl - patched in git/HEAD.  Will work with release musl-1.1.4.
 * www-client/dillo-3.0.4 - seems to work
 * www-client/elinks-0.12_pre6 - [fails to build](https://gist.github.com/hasufell/3294808e2692091c3b2a)
 * www-client/httrack-3.48.13 - [fails to build](https://gist.github.com/hasufell/6460e61fdb6519b5c6df)
