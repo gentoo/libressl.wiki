@@ -43,7 +43,7 @@
 * net-im/jabberd2-2.3.2 - seems to work
 * net-irc/hexchat-9999 - seems to work
 * net-libs/gloox-1.0.9 [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb), [ticket](http://bugs.camaya.net/ticket/?id=245)
-* net-libs/libssh-0.6.3 - seems to work
+* net-libs/libssh-0.6.4 - seems to work
 * net-libs/libssh2-1.4.3 - seems to work
 * net-libs/libvncserver-0.9.9-r1 - seems to work
 * net-libs/neon-0.30.0 - seems to work
