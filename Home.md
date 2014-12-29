@@ -23,7 +23,7 @@
 * dev-libs/libgit2-0.20.0-r1 - seems to work
 * dev-libs/poco-1.4.6_p1 - seems to work
 * dev-lua/luvit-9999 - seems to work
-* dev-perl/Net-SSLeay-1.550 [fails to build](https://gist.github.com/hasufell/c6630491dd76edbecc00)
+* dev-perl/Net-SSLeay-1.650 - seems to work
 * dev-python/pyopenssl-0.13.1 - seems to work, [compiler warnings](https://gist.github.com/hasufell/3301d5e70cd82dd7ad3c)
 * dev-qt/qtcore-4.8.5-r1 - seems to work
 * dev-vcs/git-2.0.0-r1 - seems to work
