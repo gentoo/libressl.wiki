@@ -7,7 +7,7 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * app-arch/libarchive-3.1.2-r1 - seems to work
 * app-arch/unshield-0.6_p20120308 - seems to work
 * app-crypt/mit-krb5-1.11.4 - [fails to build](https://gist.github.com/hasufell/98f17e202cb835a898bd)
-* app-crypt/qca-ossl-2.0.0_beta3-r2 - [fails to build](https://gist.github.com/hasufell/b9f86648178e2609be62)
+* app-crypt/qca-ossl-2.0.0_beta3-r2 - [with patch](https://github.com/gentoo/libressl/blob/master/app-crypt/qca-ossl/files/qca-ossl-2.0.0_beta3-libressl.patch)
 * app-emulation/virtualbox-4.3.12 - seems to work
 * app-forensics/afflib-3.7.4 - [fails to build](https://gist.github.com/hasufell/7ccce0de54ed151f1e65)
 * app-office/libreoffice-4.2.5.2 - seems to work
