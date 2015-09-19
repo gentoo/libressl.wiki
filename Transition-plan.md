@@ -1,6 +1,6 @@
 # Transition plan
 
-* no virtual
+* no virtual, just `libressl` USE flag (does _not_ substitute `ssl` USE flag)
 * sequential bumping in stable arch
 * use this repository for testing your ebuilds, because `dev-libs/libressl` in here does not block `dev-libs/openssl` (which is a dummy ebuild)
 * when you have bumped an ebuild, remove it from the list below
