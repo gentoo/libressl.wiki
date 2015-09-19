@@ -3,7 +3,7 @@
 * no virtual, just `libressl` USE flag (does _not_ substitute `ssl` USE flag)
 * sequential bumping in stable arch
 * use this repository for testing your ebuilds, because `dev-libs/libressl` in here does not block `dev-libs/openssl` (which is a dummy ebuild)
-* when you have bumped an ebuild, remove it from the list below
+* when you have bumped an ebuild, remove it from the [list below](https://github.com/gentoo/libressl/wiki/Transition-plan#packages-not-converted-yet)
 * you cannot migrate ebuilds that depend on `dev-libs/openssl:0.9.8`!
 
 ## Fixing unstable arch ebuilds
