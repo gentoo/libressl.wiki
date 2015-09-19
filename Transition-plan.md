@@ -4,6 +4,7 @@
 * sequential bumping in unstable arch
 * use [this repository](https://github.com/gentoo/libressl) for testing your ebuilds, because `dev-libs/libressl` in here does not block `dev-libs/openssl` (which is a dummy ebuild)
 * when you have bumped an ebuild, remove it from the [list below](https://github.com/gentoo/libressl/wiki/Transition-plan#packages-not-converted-yet)
+* if a package does not build with libressl, look in OpenBSD/FreeBSD and friends for patches and/or create a gentoo bug
 * you cannot migrate ebuilds that depend on `dev-libs/openssl:0.9.8`!
 
 ## Fixing unstable arch ebuilds
