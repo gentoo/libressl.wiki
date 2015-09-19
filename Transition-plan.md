@@ -10,7 +10,7 @@
 ## Fixing unstable arch ebuilds
 
 e.g. if you had
-```
+```sh
 IUSE="ssl"
 
 RDEPEND="
@@ -18,7 +18,7 @@ RDEPEND="
 "
 ```
 you will want to change it to
-```
+```sh
 IUSE="libressl ssl"
 
 RDEPEND="
