@@ -135,7 +135,6 @@ dev-db/psqlodbc
 dev-db/sqlcipher
 dev-haskell/hsopenssl
 dev-java/tomcat-native
-dev-lang/erlang
 dev-lang/parrot
 dev-lang/rubinius
 dev-lang/ruby
