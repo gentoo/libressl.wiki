@@ -354,7 +354,6 @@ net-irc/shadowircd
 net-irc/ultimate
 net-irc/unrealircd
 net-irc/xaric
-net-irc/znc
 net-libs/c-client
 net-libs/courier-authlib
 net-libs/gloox
