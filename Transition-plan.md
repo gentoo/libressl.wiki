@@ -173,13 +173,6 @@ dev-lua/luarocks
 dev-lua/luasec
 dev-lua/luvit
 dev-ml/ocaml-ssl
-dev-perl/Crypt-OpenSSL-Bignum
-dev-perl/Crypt-OpenSSL-DSA
-dev-perl/Crypt-OpenSSL-Random
-dev-perl/Crypt-OpenSSL-RSA
-dev-perl/Crypt-SMIME
-dev-perl/Crypt-SSLeay
-dev-perl/Net-SSH2
 dev-python/cryptography
 dev-python/m2crypto
 dev-python/pypy
@@ -362,14 +355,12 @@ net-libs/liboauth
 net-libs/libopkele
 net-libs/libsrtp
 net-libs/libssh
-net-libs/libssh2
 net-libs/libtorrent
 net-libs/libvncserver
 net-libs/libyahoo2
 net-libs/libzrtpcpp
 net-libs/neon
 net-libs/netembryo
-net-libs/nghttp2
 net-libs/openslp
 net-libs/ortp
 net-libs/osptoolkit
@@ -456,7 +447,6 @@ net-misc/xrdp
 net-nds/389-ds-base
 net-nds/adtool
 net-nds/ldapvi
-net-nds/openldap
 net-news/snownews
 net-nntp/inn
 net-nntp/nzbget
