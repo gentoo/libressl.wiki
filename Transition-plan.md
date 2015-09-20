@@ -142,7 +142,6 @@ dev-haskell/hsopenssl
 dev-java/tomcat-native
 dev-lang/erlang
 dev-lang/parrot
-dev-lang/python
 dev-lang/rubinius
 dev-lang/ruby
 dev-lang/swi-prolog
