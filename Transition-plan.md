@@ -48,7 +48,6 @@ app-admin/gkrellm
 app-admin/lastpass-cli
 app-admin/monit
 app-admin/radmind
-app-admin/rsyslog
 app-admin/syslog-ng
 app-admin/tripwire
 app-antivirus/clamav
