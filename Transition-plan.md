@@ -158,7 +158,6 @@ dev-libs/mongo-c-driver
 dev-libs/mongo-cxx-driver
 dev-libs/opencryptoki
 dev-libs/opensc
-dev-libs/openssl
 dev-libs/pkcs11-helper
 dev-libs/poco
 dev-libs/redland
@@ -467,7 +466,6 @@ net-p2p/ppcoind
 net-p2p/ppcoin-qt
 net-p2p/primecoind
 net-p2p/primecoin-qt
-net-p2p/pybitmessage
 net-p2p/retroshare
 net-p2p/transmission
 net-p2p/tribler
