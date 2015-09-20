@@ -103,7 +103,6 @@ app-forensics/afflib
 app-forensics/libewf
 app-i18n/mozc
 app-i18n/uim
-app-misc/ca-certificates
 app-misc/carbon-c-relay
 app-misc/pwsafe
 app-misc/tkpasman
