@@ -143,7 +143,6 @@ dev-libs/ace
 dev-libs/apr-util
 dev-libs/botan
 dev-libs/cyrus-imap-dev
-dev-libs/cyrus-sasl
 dev-libs/ecore
 dev-libs/eet
 dev-libs/efl
@@ -404,7 +403,6 @@ net-misc/aria2
 net-misc/asterisk
 net-misc/badvpn
 net-misc/cfengine
-net-misc/curl
 net-misc/dhcp
 net-misc/elliptics
 net-misc/elliptics-eblob
@@ -453,7 +451,6 @@ net-misc/vde
 net-misc/vmpsd
 net-misc/vpnc
 net-misc/vtun
-net-misc/wget
 net-misc/x11rdp
 net-misc/xrdp
 net-nds/389-ds-base
