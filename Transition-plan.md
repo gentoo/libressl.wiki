@@ -53,7 +53,6 @@ app-admin/syslog-ng
 app-admin/tripwire
 app-antivirus/clamav
 app-arch/dump
-app-arch/libarchive
 app-arch/unshield
 app-arch/xar
 app-backup/bacula
