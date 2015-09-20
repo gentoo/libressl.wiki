@@ -172,7 +172,6 @@ dev-lua/luarocks
 dev-lua/luasec
 dev-lua/luvit
 dev-ml/ocaml-ssl
-dev-python/cryptography
 dev-python/m2crypto
 dev-python/pypy
 dev-python/pypy3
@@ -354,7 +353,6 @@ net-libs/libopkele
 net-libs/libsrtp
 net-libs/libssh
 net-libs/libtorrent
-net-libs/libvncserver
 net-libs/libyahoo2
 net-libs/libzrtpcpp
 net-libs/neon
@@ -412,7 +410,6 @@ net-misc/ntp
 net-misc/omniORB
 net-misc/openconnect
 net-misc/openntpd
-net-misc/openssh
 net-misc/openvpn
 net-misc/openvswitch
 net-misc/pavuk
@@ -567,7 +564,6 @@ x11-misc/macopix
 x11-misc/qterm
 x11-misc/synergy
 x11-misc/virtualgl
-x11-misc/x11vnc
 x11-plugins/pidgin-sipe
 x11-plugins/wmium
 ```
