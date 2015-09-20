@@ -191,7 +191,6 @@ dev-util/csup
 dev-util/radare2
 dev-util/skipfish
 dev-vcs/fossil
-dev-vcs/git
 games-action/swordandsworcery
 games-mud/circlemud
 games-mud/crystal
