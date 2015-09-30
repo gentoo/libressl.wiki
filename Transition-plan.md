@@ -1,7 +1,7 @@
 # Transition plan
 
 * no virtual, just `libressl` USE flag (does _not_ substitute `ssl` USE flag)
-* sequential bumping in unstable arch
+* sequential bumping in unstable arch, just do it (for non-trivial ebuilds or even eclasses, create a bug report and make it block the [LibreSSL tracker bug](https://bugs.gentoo.org/show_bug.cgi?id=561854))
 * use [this repository](https://github.com/gentoo/libressl) for testing your ebuilds, because `dev-libs/libressl` in here does not block `dev-libs/openssl` (which is a dummy ebuild)
 * when you have bumped an ebuild, remove it from the [list below](https://github.com/gentoo/libressl/wiki/Transition-plan#packages-not-converted-yet)
 * if a package does not build with libressl, look in [OpenBSD](http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/)/[FreeBSD](https://github.com/freebsd/freebsd-ports) and friends for patches and/or create a gentoo bug
