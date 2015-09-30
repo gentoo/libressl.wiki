@@ -319,7 +319,6 @@ net-irc/charybdis
 net-irc/eggdrop
 net-irc/epic4
 net-irc/epic5
-net-irc/hexchat
 net-irc/iip
 net-irc/inspircd
 net-irc/iroffer-dinoex
