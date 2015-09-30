@@ -334,8 +334,6 @@ net-irc/ultimate
 net-irc/unrealircd
 net-irc/xaric
 net-libs/c-client
-net-libs/gloox
-net-libs/gsoap
 net-libs/ldns
 net-libs/libbt
 net-libs/libetpan
