@@ -124,7 +124,6 @@ dev-ada/polyorb
 dev-cpp/asio
 dev-cpp/commoncpp2
 dev-cpp/rudiments
-dev-db/couchdb
 dev-db/drizzle
 dev-db/libzdb
 dev-db/mongodb
