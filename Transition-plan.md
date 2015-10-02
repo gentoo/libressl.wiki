@@ -139,7 +139,6 @@ dev-lang/rubinius
 dev-lang/ruby
 dev-lang/swi-prolog
 dev-libs/ace
-dev-libs/eet
 dev-libs/efl
 dev-libs/engine_pkcs11
 dev-libs/Ice
