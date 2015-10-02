@@ -139,9 +139,6 @@ dev-lang/rubinius
 dev-lang/ruby
 dev-lang/swi-prolog
 dev-libs/ace
-dev-libs/apr-util
-dev-libs/botan
-dev-libs/cyrus-imap-dev
 dev-libs/ecore
 dev-libs/eet
 dev-libs/efl
