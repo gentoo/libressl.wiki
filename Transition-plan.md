@@ -235,7 +235,6 @@ media-sound/mumble
 media-sound/murmur
 media-sound/pulseaudio
 media-sound/spotify
-media-sound/umurmur
 media-sound/xmms2
 media-tv/mythtv
 media-tv/tvheadend
