@@ -165,7 +165,6 @@ dev-ml/ocaml-ssl
 dev-python/pypy
 dev-python/pypy3
 dev-python/pypy-bin
-dev-python/vertex
 dev-qt/qtcore
 dev-qt/qtnetwork
 dev-ruby/eventmachine
