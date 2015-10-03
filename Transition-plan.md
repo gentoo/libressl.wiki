@@ -140,7 +140,6 @@ dev-lang/ruby
 dev-lang/swi-prolog
 dev-libs/ace
 dev-libs/Ice
-dev-libs/libgit2
 dev-libs/libmowgli
 dev-libs/libp11
 dev-libs/libsecp256k1
