@@ -203,7 +203,6 @@ mail-filter/opensmtpd-extras
 mail-filter/policyd
 mail-filter/popfile
 mail-filter/sid-milter
-mail-filter/spamassassin
 mail-filter/spamdyke
 mail-mta/msmtp
 mail-mta/netqmail
