@@ -116,7 +116,6 @@ app-pda/libimobiledevice
 app-portage/conf-update
 app-portage/deltup
 app-shells/rrs
-app-text/acroread
 app-text/htmldoc
 app-text/mupdf
 app-text/podofo
