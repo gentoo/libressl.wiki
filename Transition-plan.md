@@ -162,7 +162,6 @@ dev-lua/luarocks
 dev-lua/luasec
 dev-lua/luvit
 dev-ml/ocaml-ssl
-dev-python/m2crypto
 dev-python/pypy
 dev-python/pypy3
 dev-python/pypy-bin
