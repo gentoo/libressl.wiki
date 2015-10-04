@@ -210,7 +210,6 @@ media-sound/amarok				2
 media-sound/cmusfm				0
 media-sound/karlyriceditor		0
 media-sound/murmur				0
-media-sound/pulseaudio			131
 media-sound/spotify				0
 media-sound/xmms2				4
 media-tv/mythtv					2
@@ -236,7 +235,6 @@ net-analyzer/ncrack				0
 net-analyzer/nessus-client		0
 net-analyzer/nessus-libraries	4
 net-analyzer/nessus-plugins		1
-net-analyzer/net-snmp			47
 net-analyzer/nikto				0
 net-analyzer/nmap				8
 net-analyzer/nrpe				1
