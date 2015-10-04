@@ -86,7 +86,6 @@ app-crypt/tpm-emulator			0
 app-crypt/tpm-tools				2
 app-crypt/trousers				7
 app-crypt/xca					0
-app-editors/xemacs				134
 app-emulation/crossover-bin		0
 app-emulation/ganeti			3
 app-emulation/open-vm-tools		0
@@ -202,7 +201,6 @@ mail-filter/spamdyke			0
 mail-mta/msmtp					1
 mail-mta/netqmail				4
 mail-mta/opensmtpd				2
-mail-mta/postfix				4
 mail-mta/qmail-ldap				5
 mail-mta/ssmtp					1
 media-libs/openimageio			2
@@ -253,8 +251,6 @@ net-analyzer/tcpflow			1
 net-analyzer/thc-ipv6			0
 net-dialup/accel-ppp			0
 net-dialup/freeradius			1
-net-dialup/ppp					20
-net-dns/bind-tools				19
 net-dns/dnssec-root				2
 net-dns/dnssec-validator		3
 net-dns/knot					0
