@@ -186,7 +186,6 @@ mail-client/alpine				2
 mail-client/balsa				0
 mail-client/cone				0
 mail-client/mail-notification	0
-mail-client/mutt				0
 mail-client/nail				1
 mail-client/sylpheed			1
 mail-filter/gld					0
