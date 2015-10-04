@@ -206,14 +206,12 @@ mail-mta/opensmtpd				2
 mail-mta/postfix				4
 mail-mta/qmail-ldap				5
 mail-mta/ssmtp					1
-media-libs/liblrdf				8
 media-libs/openimageio			2
 media-libs/opusfile				7
 media-plugins/vdr-vdrmanager	0
 media-sound/amarok				2
 media-sound/cmusfm				0
 media-sound/karlyriceditor		0
-media-sound/mumble				2
 media-sound/murmur				0
 media-sound/pulseaudio			131
 media-sound/spotify				0
