@@ -125,7 +125,6 @@ dev-db/libzdb					1
 dev-db/mongodb					6
 dev-db/mysql-connector-c++		2
 dev-db/pgpool2					0
-dev-db/postgresql				152
 dev-db/psqlodbc					0
 dev-db/sqlcipher				2
 dev-haskell/hsopenssl			7
