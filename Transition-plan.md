@@ -45,12 +45,10 @@ app-accessibility/edbrowse		0
 app-admin/apache-tools			3
 app-admin/clustershell			0
 app-admin/conserver				0
-app-admin/gkrellm				31
 app-admin/lastpass-cli			0
 app-admin/monit					0
 app-admin/radmind				0
 app-admin/tripwire				1
-app-antivirus/clamav			20
 app-arch/dump					4
 app-arch/xar					0
 app-backup/bacula				0
@@ -73,13 +71,11 @@ app-crypt/gnupg-pkcs11-scd		0
 app-crypt/heimdal				5
 app-crypt/johntheripper			2
 app-crypt/keynote				0
-app-crypt/mit-krb5				21
 app-crypt/openssl-tpm-engine	0
 app-crypt/ophcrack				0
 app-crypt/osslsigncode			0
 app-crypt/pesign				0
 app-crypt/pkcs11-dump			0
-app-crypt/qca					32
 app-crypt/qca-ossl				2
 app-crypt/sbsigntool			1
 app-crypt/sign					0
@@ -183,7 +179,6 @@ games-mud/circlemud				0
 games-mud/crystal				0
 games-mud/tf					0
 games-puzzle/meandmyshadow		0
-gnome-base/gnome-vfs			19
 gnome-extra/libgda				4
 gnustep-base/gnustep-base		2
 gnustep-libs/pantomime			1
@@ -226,7 +221,6 @@ media-sound/xmms2				4
 media-tv/mythtv					2
 media-tv/tvheadend				0
 media-video/aacskeys			0
-media-video/ffmpeg				63
 media-video/gpac				4
 media-video/libav				45
 media-video/rtmpdump			10
