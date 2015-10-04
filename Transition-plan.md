@@ -348,7 +348,6 @@ net-misc/aria2					2
 net-misc/asterisk				7
 net-misc/badvpn					0
 net-misc/cfengine				0
-net-misc/dhcp					7
 net-misc/elliptics				0
 net-misc/elliptics-eblob		1
 net-misc/freerdp				6
