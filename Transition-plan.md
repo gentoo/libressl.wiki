@@ -322,11 +322,9 @@ net-libs/libircclient			4
 net-libs/liboauth				4
 net-libs/libopkele				1
 net-libs/libsrtp				5
-net-libs/libssh					18
 net-libs/libtorrent				1
 net-libs/libyahoo2				1
 net-libs/libzrtpcpp				2
-net-libs/neon					17
 net-libs/netembryo				0
 net-libs/openslp				6
 net-libs/ortp					5
