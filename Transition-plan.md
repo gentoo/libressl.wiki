@@ -329,7 +329,6 @@ net-libs/netembryo				0
 net-libs/openslp				6
 net-libs/ortp					5
 net-libs/osptoolkit				1
-net-libs/polarssl				10
 net-libs/ptlib					6
 net-libs/rb_libtorrent			6
 net-libs/serf					2
