@@ -201,7 +201,6 @@ mail-mta/opensmtpd				2
 mail-mta/qmail-ldap				5
 mail-mta/ssmtp					1
 media-libs/openimageio			2
-media-libs/opusfile				7
 media-plugins/vdr-vdrmanager	0
 media-sound/amarok				2
 media-sound/cmusfm				0
@@ -233,7 +232,6 @@ net-analyzer/nessus-client		0
 net-analyzer/nessus-libraries	4
 net-analyzer/nessus-plugins		1
 net-analyzer/nikto				0
-net-analyzer/nmap				8
 net-analyzer/nrpe				1
 net-analyzer/ntop				0
 net-analyzer/pchar				0
@@ -241,7 +239,6 @@ net-analyzer/postal				0
 net-analyzer/ssldump			0
 net-analyzer/sslscan			0
 net-analyzer/sslsniff			0
-net-analyzer/tcpdump			4
 net-analyzer/tcpflow			1
 net-analyzer/thc-ipv6			0
 net-dialup/accel-ppp			0
@@ -301,7 +298,6 @@ net-irc/ultimate				0
 net-irc/unrealircd				0
 net-irc/xaric					0
 net-libs/c-client				3
-net-libs/ldns					7
 net-libs/libbt					0
 net-libs/libetpan				3
 net-libs/libeXosip				1
@@ -474,7 +470,6 @@ sys-freebsd/freebsd-rescue		0
 sys-freebsd/freebsd-sbin		3
 sys-freebsd/freebsd-ubin		14
 sys-freebsd/freebsd-usbin		4
-sys-fs/cryptsetup				9
 sys-fs/diskdev_cmds				1
 sys-fs/dmg2img					0
 sys-fs/ecryptfs-utils			0
