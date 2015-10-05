@@ -85,7 +85,6 @@ app-crypt/tc-play				0
 app-crypt/tinyca				0
 app-crypt/tpm-emulator			0
 app-crypt/tpm-tools				2
-app-crypt/trousers				7
 app-crypt/xca					0
 app-emulation/crossover-bin		0
 app-emulation/ganeti			3
