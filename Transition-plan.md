@@ -32,10 +32,10 @@ RDEPEND="
 
 ## Eclasses not converted yet
 ```
-apache-2.eclass
+apache-2.eclass    (bug 562324)
 bitcoincore.eclass
-mysql-multilib.eclass
-mysql-v2.eclass
+mysql-multilib.eclass    (bug 560936)
+mysql-v2.eclass    (bug 560936)
 ssl-cert.eclass
 ```
 
@@ -43,7 +43,7 @@ ssl-cert.eclass
 The trailing number represents the packages reverse dependencies and gives a rough priority overview.
 ```
 app-accessibility/edbrowse		0
-app-admin/apache-tools			3
+app-admin/apache-tools			3    (bug 562324)
 app-admin/clustershell			0
 app-admin/conserver				0
 app-admin/lastpass-cli			0
@@ -105,7 +105,7 @@ app-misc/tkpasman				0
 app-mobilephone/kannel			1
 app-mobilephone/kannel-sqlbox	0
 app-office/grisbi				0
-app-office/libreoffice			10
+app-office/libreoffice			10    (bug 562336)
 app-office/odeskteam			0
 app-office/QtBitcoinTrader		0
 app-pda/libimobiledevice		7
@@ -128,10 +128,10 @@ dev-haskell/hsopenssl			7
 dev-java/tomcat-native			0
 dev-lang/parrot					2
 dev-lang/rubinius				1
-dev-lang/ruby					663
+dev-lang/ruby					663    (bug 562286)
 dev-lang/swi-prolog				3
 dev-libs/ace					2
-dev-libs/Ice					1
+dev-libs/Ice					1    (bug 562122)
 dev-libs/libmowgli				5
 dev-libs/libp11					2
 dev-libs/libsecp256k1			3
@@ -154,8 +154,8 @@ dev-ml/ocaml-ssl				4
 dev-python/pypy					1
 dev-python/pypy3				1
 dev-python/pypy-bin				1
-dev-qt/qtcore					1080
-dev-qt/qtnetwork				95
+dev-qt/qtcore					1080    (bug 562048)
+dev-qt/qtnetwork				95    (bug 562050)
 dev-ruby/eventmachine			4
 dev-ruby/ruby-ldap				2
 dev-scheme/bigloo				2
@@ -208,7 +208,7 @@ media-tv/mythtv					2
 media-tv/tvheadend				0
 media-video/aacskeys			0
 media-video/gpac				4
-media-video/libav				45
+media-video/libav				45    (bug 562256)
 media-video/rtmpdump			10
 net-analyzer/amap				0
 net-analyzer/dsniff				0
@@ -486,7 +486,7 @@ www-misc/htdig					1
 www-misc/litmus					0
 www-misc/zoneminder				0
 www-plugins/gnash				0
-www-servers/apache				107
+www-servers/apache				107    (bug 562324)
 www-servers/bozohttpd			3
 www-servers/cherokee			3
 www-servers/gatling				0
@@ -494,7 +494,7 @@ www-servers/pound				0
 www-servers/pshs				0
 www-servers/uwsgi				1
 www-servers/webfs				1
-x11-base/xorg-server			356
+x11-base/xorg-server			356    (bug 561906)
 x11-misc/growl-for-linux		0
 x11-misc/macopix				0
 x11-misc/qterm					0
