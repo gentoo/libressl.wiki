@@ -6,6 +6,7 @@
 * when you have bumped an ebuild, remove it from the [list below](https://github.com/gentoo/libressl/wiki/Transition-plan#packages-not-converted-yet)
 * if a package does not build with libressl, look in [OpenBSD ports](http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/), [FreeBSD ports](https://github.com/freebsd/freebsd-ports), [FreeBSD LibreSSL/Ports](https://wiki.freebsd.org/LibreSSL/Ports) and friends for patches and/or create a gentoo bug
 * you cannot migrate ebuilds that depend on `dev-libs/openssl:0.9.8`!
+* don't make `libressl` USE flag collide with `openssl` USE flag. user should be able to set `USE="openssl libressl"`
 
 ## Fixing unstable arch ebuilds
 
