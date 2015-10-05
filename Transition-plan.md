@@ -143,8 +143,6 @@ dev-libs/mongo-c-driver			2
 dev-libs/mongo-cxx-driver		0
 dev-libs/opencryptoki			2
 dev-libs/opensc					1
-dev-libs/pkcs11-helper			6
-dev-libs/poco					5
 dev-libs/skyutils				1
 dev-libs/tntnet					1
 dev-libs/ucommon				2
