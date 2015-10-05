@@ -354,7 +354,6 @@ net-misc/freerdp				6
 net-misc/gogoc					0
 net-misc/guacamole-server		1
 net-misc/icecast				1
-net-misc/iputils				7
 net-misc/ipv6calc				0
 net-misc/italc					0
 net-misc/kumofs					0
