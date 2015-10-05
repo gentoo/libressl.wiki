@@ -380,7 +380,6 @@ net-misc/suite3270				0
 net-misc/tinc					0
 net-misc/tlsdate				0
 net-misc/tn5250					0
-net-misc/tor					5
 net-misc/uftp					0
 net-misc/vde					2
 net-misc/vmpsd					0
