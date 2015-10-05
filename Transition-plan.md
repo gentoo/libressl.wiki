@@ -490,7 +490,6 @@ www-servers/apache				107
 www-servers/bozohttpd			3
 www-servers/cherokee			3
 www-servers/gatling				0
-www-servers/lighttpd			6
 www-servers/pound				0
 www-servers/pshs				0
 www-servers/uwsgi				1
