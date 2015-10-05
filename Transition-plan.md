@@ -113,7 +113,6 @@ app-portage/conf-update			0
 app-portage/deltup				1
 app-shells/rrs					0
 app-text/htmldoc				4
-app-text/mupdf					6
 app-text/podofo					4
 dev-ada/polyorb					0
 dev-cpp/asio					5
@@ -306,10 +305,8 @@ net-libs/libtorrent				1
 net-libs/libyahoo2				1
 net-libs/libzrtpcpp				2
 net-libs/netembryo				0
-net-libs/openslp				6
 net-libs/ortp					5
 net-libs/osptoolkit				1
-net-libs/ptlib					6
 net-libs/rb_libtorrent			6
 net-libs/serf					2
 net-libs/sofia-sip				3
@@ -338,7 +335,6 @@ net-misc/badvpn					0
 net-misc/cfengine				0
 net-misc/elliptics				0
 net-misc/elliptics-eblob		1
-net-misc/freerdp				6
 net-misc/gogoc					0
 net-misc/guacamole-server		1
 net-misc/icecast				1
