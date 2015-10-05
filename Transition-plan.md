@@ -121,7 +121,6 @@ dev-cpp/commoncpp2				3
 dev-cpp/rudiments				0
 dev-db/drizzle					2
 dev-db/libzdb					1
-dev-db/mongodb					6
 dev-db/mysql-connector-c++		2
 dev-db/pgpool2					0
 dev-db/psqlodbc					0
@@ -161,7 +160,6 @@ dev-qt/qtnetwork				95
 dev-ruby/eventmachine			4
 dev-ruby/ruby-ldap				2
 dev-scheme/bigloo				2
-dev-scheme/gauche				9
 dev-tcltk/tls					4
 dev-util/android-tools			0
 dev-util/bunny					0
@@ -224,7 +222,6 @@ net-analyzer/hydra				0
 net-analyzer/icinga2			2
 net-analyzer/ike-scan			0
 net-analyzer/monitoring-plugins	4
-net-analyzer/nagios-plugins		9
 net-analyzer/nagircbot			0
 net-analyzer/ncrack				0
 net-analyzer/nessus-client		0
@@ -337,7 +334,6 @@ net-mail/up-imapproxy			0
 net-mail/uw-imap				1
 net-mail/uw-mailutils			1
 net-misc/aria2					2
-net-misc/asterisk				7
 net-misc/badvpn					0
 net-misc/cfengine				0
 net-misc/elliptics				0
@@ -356,7 +352,6 @@ net-misc/mico					0
 net-misc/mulk					0
 net-misc/ntp					4
 net-misc/omniORB				0
-net-misc/openconnect			6
 net-misc/openntpd				2
 net-misc/openvpn				3
 net-misc/openvswitch			2
