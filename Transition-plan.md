@@ -325,7 +325,6 @@ net-mail/courier-imap			1
 net-mail/cyrus-imap-admin		0
 net-mail/cyrus-imapd			0
 net-mail/dbmail					0
-net-mail/dovecot				5
 net-mail/fdm					0
 net-mail/fetchmail				0
 net-mail/gnubiff				0
