@@ -69,7 +69,7 @@ app-crypt/crackpkcs12			0
 app-crypt/easy-rsa				0
 app-crypt/efitools				0
 app-crypt/gnupg-pkcs11-scd		0
-app-crypt/heimdal				5
+app-crypt/heimdal				5       (bug 562374)
 app-crypt/johntheripper			2
 app-crypt/keynote				0
 app-crypt/openssl-tpm-engine	0
