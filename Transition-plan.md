@@ -32,10 +32,10 @@ RDEPEND="
 
 ## Eclasses not converted yet
 ```
-apache-2.eclass    (bug 562324)
+apache-2.eclass          (bug 562324)
 bitcoincore.eclass
 mysql-multilib.eclass    (bug 560936)
-mysql-v2.eclass    (bug 560936)
+mysql-v2.eclass          (bug 560936)
 ssl-cert.eclass
 ```
 
