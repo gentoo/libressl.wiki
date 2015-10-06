@@ -131,7 +131,7 @@ dev-lang/rubinius				1
 dev-lang/ruby					663    (bug 562286)
 dev-lang/swi-prolog				3
 dev-libs/ace					2
-dev-libs/Ice					1     (bug 562122)
+dev-libs/Ice					1      (bug 562122)
 dev-libs/libmowgli				5
 dev-libs/libp11					2
 dev-libs/libsecp256k1			3
