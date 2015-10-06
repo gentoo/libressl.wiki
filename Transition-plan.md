@@ -90,7 +90,6 @@ app-emulation/crossover-bin		0
 app-emulation/ganeti			3
 app-emulation/open-vm-tools		0
 app-emulation/spice				2
-app-emulation/virtualbox		4
 app-emulation/vmware-player		1
 app-emulation/vmware-view-open-client 0
 app-emulation/vmware-vix		0
@@ -124,7 +123,6 @@ dev-db/mysql-connector-c++		2
 dev-db/pgpool2					0
 dev-db/psqlodbc					0
 dev-db/sqlcipher				2
-dev-haskell/hsopenssl			7
 dev-java/tomcat-native			0
 dev-lang/parrot					2
 dev-lang/rubinius				1
