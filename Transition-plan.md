@@ -34,13 +34,19 @@ RDEPEND="
 ```
 apache-2.eclass          (bug 562324)
 bitcoincore.eclass
-mysql-multilib.eclass    (bug 560936)
-mysql-v2.eclass          (bug 560936)
 ssl-cert.eclass
+```
+
+## Packages which need to be forked
+
+```
+dev-db/mysql
+dev-db/mariadb
 ```
 
 ## Packages not converted yet
 The trailing number represents the packages reverse dependencies and gives a rough priority overview.
+
 ```
 app-accessibility/edbrowse		0
 app-admin/apache-tools			3       (bug 562324)
