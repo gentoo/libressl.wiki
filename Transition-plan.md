@@ -39,7 +39,7 @@ ssl-cert.eclass
 
 ## Packages which need to be forked
 
-For these packages, the maintainers have denied collaboration, so they will need to be forked, as in `${CATEGORY}/${PN}-libressl` and possibly creating virtuals.
+For these packages, the maintainers have denied ebuild patches, so they will need to be forked, as in `${CATEGORY}/${PN}-libressl` and possibly creating virtuals.
 
 ```
 dev-db/mysql
