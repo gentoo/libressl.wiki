@@ -370,7 +370,6 @@ net-misc/ssvnc					0
 net-misc/stargazer				0
 net-misc/stone					0
 net-misc/strongswan				0
-net-misc/stunnel				3
 net-misc/stuntman				0
 net-misc/suite3270				0
 net-misc/tinc					0
