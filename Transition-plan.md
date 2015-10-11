@@ -182,17 +182,8 @@ gnustep-base/gnustep-base		2
 gnustep-libs/pantomime			1
 kde-apps/kopete					5
 kde-base/kdelibs				539
-mail-client/alpine				2
-mail-client/balsa				0
 mail-client/cone				0
-mail-client/mail-notification	0
-mail-client/nail				1
-mail-client/sylpheed			1
-mail-filter/gld					0
-mail-filter/imapfilter			0
-mail-filter/libdkim				0
 mail-filter/opendkim			1
-mail-filter/opensmtpd-extras	0
 mail-filter/policyd				0
 mail-filter/popfile				0
 mail-filter/sid-milter			0
