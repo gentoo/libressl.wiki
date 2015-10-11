@@ -184,13 +184,6 @@ kde-apps/kopete					5
 kde-base/kdelibs				539
 mail-client/cone				0
 mail-filter/opendkim			1
-mail-filter/policyd				0
-mail-filter/popfile				0
-mail-filter/sid-milter			0
-mail-filter/spamdyke			0
-mail-mta/msmtp					1
-mail-mta/netqmail				4
-mail-mta/opensmtpd				2
 mail-mta/qmail-ldap				5
 mail-mta/ssmtp					1
 media-libs/openimageio			2
