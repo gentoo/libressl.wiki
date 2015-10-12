@@ -478,7 +478,6 @@ www-misc/zoneminder				0
 www-plugins/gnash				0
 www-servers/apache				107     (bug 562324)
 www-servers/nginx				5
-x11-base/xorg-server			356     (bug 561906)
 x11-misc/growl-for-linux		0
 x11-misc/macopix				0
 x11-misc/qterm					0
