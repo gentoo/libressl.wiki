@@ -477,13 +477,6 @@ www-misc/litmus					0
 www-misc/zoneminder				0
 www-plugins/gnash				0
 www-servers/apache				107     (bug 562324)
-www-servers/bozohttpd			3
-www-servers/cherokee			3
-www-servers/gatling				0
-www-servers/pound				0
-www-servers/pshs				0
-www-servers/uwsgi				1
-www-servers/webfs				1
 x11-base/xorg-server			356     (bug 561906)
 x11-misc/growl-for-linux		0
 x11-misc/macopix				0
