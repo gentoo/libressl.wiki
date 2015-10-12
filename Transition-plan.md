@@ -112,7 +112,6 @@ app-misc/tkpasman				0
 app-mobilephone/kannel			1
 app-mobilephone/kannel-sqlbox	0
 app-office/grisbi				0
-app-office/libreoffice			10      (bug 562336)
 app-office/odeskteam			0
 app-office/QtBitcoinTrader		0
 app-pda/libimobiledevice		7
