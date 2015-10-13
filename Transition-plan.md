@@ -152,6 +152,7 @@ dev-libs/xmlsec					2
 dev-libs/xml-security-c			1
 dev-libs/yaz					3
 dev-lua/luacrypto				1
+dev-lua/lua-openssl			    0
 dev-lua/luarocks				0
 dev-lua/luasec					1
 dev-lua/luvit					0
