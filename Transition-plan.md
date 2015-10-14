@@ -32,7 +32,6 @@ RDEPEND="
 
 ## Eclasses not converted yet
 ```
-apache-2.eclass          (bug 562324)
 bitcoincore.eclass
 ssl-cert.eclass
 ```
@@ -51,7 +50,6 @@ The trailing number represents the packages reverse dependencies and gives a rou
 
 ```
 app-accessibility/edbrowse		0
-app-admin/apache-tools			3       (bug 562324)
 app-admin/clustershell			0
 app-admin/conserver				0
 app-admin/lastpass-cli			0
@@ -476,7 +474,6 @@ www-misc/htdig					1
 www-misc/litmus					0
 www-misc/zoneminder				0
 www-plugins/gnash				0
-www-servers/apache				107     (bug 562324)
 www-servers/nginx				5
 x11-misc/growl-for-linux		0
 x11-misc/macopix				0
