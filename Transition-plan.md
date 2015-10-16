@@ -256,7 +256,6 @@ net-im/centerim					0
 net-im/climm					0
 net-im/ejabberd					1
 net-im/ekg2						0
-net-im/jabberd2					1
 net-im/licq						0
 net-im/prosody					0
 net-im/vacuum					0
