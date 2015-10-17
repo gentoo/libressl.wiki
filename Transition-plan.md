@@ -469,7 +469,7 @@ www-misc/htdig					1
 www-misc/litmus					0
 www-misc/zoneminder				0
 www-plugins/gnash				0
-www-servers/nginx				5
+www-servers/nginx				5      (bug 563358)
 x11-misc/growl-for-linux		0
 x11-misc/macopix				0
 x11-misc/qterm					0
