@@ -223,7 +223,7 @@ net-analyzer/tcpflow			1
 net-analyzer/thc-ipv6			0
 net-dialup/accel-ppp			0
 net-dialup/freeradius			1
-net-dns/bind
+net-dns/bind					0      (bug 563362)
 net-dns/dnssec-root				2
 net-dns/dnssec-validator		3
 net-dns/knot					0
