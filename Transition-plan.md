@@ -196,7 +196,6 @@ media-tv/mythtv					2
 media-tv/tvheadend				0
 media-video/aacskeys			0
 media-video/gpac				4
-media-video/libav				45      (bug 562256)
 media-video/rtmpdump			10
 net-analyzer/amap				0
 net-analyzer/dsniff				0
