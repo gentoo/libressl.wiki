@@ -131,7 +131,6 @@ dev-db/sqlcipher				2
 dev-java/tomcat-native			0
 dev-lang/parrot					2
 dev-lang/rubinius				1
-dev-lang/ruby					663    (bug 562286)
 dev-lang/swi-prolog				3
 dev-libs/ace					2
 dev-libs/Ice					1      (bug 562122)
