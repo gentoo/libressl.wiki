@@ -36,15 +36,6 @@ bitcoincore.eclass
 ssl-cert.eclass
 ```
 
-## Packages which need to be forked
-
-For these packages, the maintainers have denied ebuild patches, so they will need to be forked, as in `${CATEGORY}/${PN}-libressl` and possibly creating virtuals.
-
-```
-dev-db/mysql
-dev-db/mariadb
-```
-
 ## Packages not converted yet
 The trailing number represents the packages reverse dependencies and gives a rough priority overview.
 
