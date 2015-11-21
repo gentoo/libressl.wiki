@@ -447,17 +447,10 @@ www-apache/mod_ldap_userdir		0
 www-apache/mod_log_sql			0
 www-apache/mod_qos				0
 www-apps/cgit					0
-www-client/dillo				1
-www-client/elinks				5
-www-client/httrack				0
 www-client/jd					0
-www-client/links				5
 www-client/lynx					27
-www-client/phantomjs			2
-www-client/qupzilla				0
 www-client/w3m					5
 www-client/w3mmee				1
-www-misc/htdig					1
 www-misc/litmus					0
 www-misc/zoneminder				0
 www-plugins/gnash				0
