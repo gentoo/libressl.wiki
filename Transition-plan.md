@@ -455,11 +455,7 @@ www-misc/litmus					0
 www-misc/zoneminder				0
 www-plugins/gnash				0
 www-servers/nginx				5      (bug 563358)
-x11-misc/growl-for-linux		0
 x11-misc/macopix				0
-x11-misc/qterm					0
-x11-misc/synergy				1
-x11-misc/virtualgl				1
 x11-plugins/pidgin-sipe			1
 x11-plugins/wmium				0
 ```
