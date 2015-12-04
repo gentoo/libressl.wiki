@@ -457,5 +457,5 @@ www-plugins/gnash				0
 www-servers/nginx				5      (bug 563358)
 x11-misc/macopix				0
 x11-plugins/pidgin-sipe			1
-x11-plugins/wmium			0      (to be treecleaned, bug #567532)
+x11-plugins/wmium				0      (to be treecleaned, bug #567532)
 ```
