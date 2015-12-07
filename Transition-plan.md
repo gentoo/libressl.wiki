@@ -223,8 +223,6 @@ net-dns/namecoind				0
 net-dns/namecoin-qt				0
 net-dns/nsd						0
 net-dns/unbound					5
-net-firewall/fwbuilder			0
-net-firewall/ipsec-tools		0
 net-fs/cvmfs					0
 net-fs/netatalk					0
 net-ftp/frox					0
