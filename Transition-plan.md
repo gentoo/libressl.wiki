@@ -40,12 +40,6 @@ ssl-cert.eclass
 The trailing number represents the packages reverse dependencies and gives a rough priority overview.
 
 ```
-app-admin/clustershell			0
-app-admin/conserver				0
-app-admin/lastpass-cli			0
-app-admin/monit					0
-app-admin/radmind				0
-app-admin/tripwire				1
 app-backup/bacula				0
 app-backup/bareos				0
 app-backup/boxbackup			0
