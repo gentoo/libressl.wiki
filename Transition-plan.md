@@ -365,7 +365,6 @@ net-p2p/ppcoin-qt				0
 net-p2p/primecoind				0
 net-p2p/primecoin-qt			0
 net-p2p/retroshare				0
-net-p2p/transmission			0
 net-p2p/tribler					0
 net-p2p/wire					0
 net-print/gtklp					0
