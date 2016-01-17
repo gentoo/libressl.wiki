@@ -104,7 +104,6 @@ dev-ada/polyorb					0
 dev-cpp/asio					5
 dev-cpp/commoncpp2				3
 dev-cpp/rudiments				0
-dev-db/drizzle					2
 dev-db/libzdb					1
 dev-db/mysql-connector-c++		2
 dev-db/pgpool2					0
