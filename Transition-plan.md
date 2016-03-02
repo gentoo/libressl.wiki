@@ -129,7 +129,6 @@ dev-libs/ucommon				2
 dev-libs/xmlsec					2
 dev-libs/xml-security-c			1
 dev-libs/yaz					3
-dev-lua/luacrypto				1
 dev-lua/lua-openssl			    0
 dev-lua/luarocks				0
 dev-lua/luasec					1
@@ -211,7 +210,6 @@ net-dns/knot					0
 net-dns/mydns					0
 net-dns/namecoind				0
 net-dns/namecoin-qt				0
-net-dns/nsd						0
 net-dns/unbound					5
 net-fs/cvmfs					0
 net-fs/netatalk					0
@@ -233,7 +231,6 @@ net-im/climm					0
 net-im/ejabberd					1
 net-im/ekg2						0
 net-im/licq						0
-net-im/prosody					0
 net-im/vacuum					0
 net-irc/atheme-services			0
 net-irc/bip						0
@@ -272,7 +269,6 @@ net-libs/netembryo				0
 net-libs/ortp					5
 net-libs/osptoolkit				1
 net-libs/rb_libtorrent			6
-net-libs/serf					2
 net-libs/sofia-sip				3
 net-libs/wvstreams				1
 net-libs/xrootd					1
@@ -435,7 +431,6 @@ www-apache/mod_log_sql			0
 www-apache/mod_qos				0
 www-apps/cgit					0
 www-client/jd					0
-www-client/lynx					27
 www-client/w3m					5
 www-client/w3mmee				1
 www-misc/litmus					0
