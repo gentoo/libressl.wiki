@@ -149,7 +149,6 @@ gnome-extra/libgda				4
 gnustep-base/gnustep-base		2
 gnustep-libs/pantomime			1
 kde-apps/kopete					5
-kde-base/kdelibs				539
 mail-client/cone				0
 mail-filter/opendkim			1
 mail-mta/msmtp                  1
