@@ -15,7 +15,7 @@ e.g. if you had
 IUSE="ssl"
 
 RDEPEND="
-    ssl? ( dev-libs/openssl:0 )
+    ssl? ( dev-libs/openssl:0= )
 "
 ```
 you will want to change it to
@@ -24,8 +24,8 @@ IUSE="libressl ssl"
 
 RDEPEND="
 	ssl? (
-		!libressl? ( dev-libs/openssl:0 )
-		libressl? ( dev-libs/libressl )
+		!libressl? ( dev-libs/openssl:0= )
+		libressl? ( dev-libs/libressl:0= )
 	)
 "
 ```
@@ -40,13 +40,6 @@ ssl-cert.eclass
 The trailing number represents the packages reverse dependencies and gives a rough priority overview.
 
 ```
-app-backup/bacula				0
-app-backup/bareos				0
-app-backup/boxbackup			0
-app-backup/burp					0
-app-backup/dar					1
-app-backup/rear					0
-app-backup/tarsnap				0
 app-benchmarks/httperf			0
 app-benchmarks/siege			0
 app-benchmarks/wrk				0
