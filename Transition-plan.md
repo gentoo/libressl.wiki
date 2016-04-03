@@ -151,9 +151,7 @@ gnustep-libs/pantomime			1
 kde-apps/kopete					5
 mail-client/cone				0
 mail-filter/opendkim			1
-mail-mta/msmtp                  1
 mail-mta/qmail-ldap				5
-mail-mta/ssmtp					1
 media-libs/openimageio			2
 media-plugins/vdr-vdrmanager	0
 media-sound/amarok				2
