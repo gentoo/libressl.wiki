@@ -421,7 +421,6 @@ www-apache/mod_log_sql			0
 www-apache/mod_qos				0
 www-apps/cgit					0
 www-client/jd					0
-www-client/w3m					5
 www-client/w3mmee				1
 www-misc/litmus					0
 www-misc/zoneminder				0
