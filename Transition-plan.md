@@ -92,7 +92,6 @@ app-portage/conf-update			0
 app-portage/deltup				1
 app-shells/rrs					0
 app-text/htmldoc				4
-app-text/podofo					4
 dev-ada/polyorb					0
 dev-cpp/asio					5
 dev-cpp/commoncpp2				3
