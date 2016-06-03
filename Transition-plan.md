@@ -116,7 +116,6 @@ dev-lua/luarocks				0
 dev-lua/luasec					1
 dev-lua/luvit					0
 dev-ml/ocaml-ssl				4
-dev-python/pypy					1
 dev-python/pypy-bin				1
 dev-qt/qtnetwork				95      (bug 562050)
 dev-ruby/eventmachine			4
