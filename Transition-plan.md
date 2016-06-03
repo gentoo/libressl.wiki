@@ -40,16 +40,6 @@ ssl-cert.eclass
 The trailing number represents the packages reverse dependencies and gives a rough priority overview.
 
 ```
-app-benchmarks/httperf			0
-app-benchmarks/siege			0
-app-benchmarks/wrk				0
-app-crypt/af_alg				0
-app-crypt/cardpeek				0
-app-crypt/chntpw				0
-app-crypt/crackpkcs12			0
-app-crypt/easy-rsa				0
-app-crypt/efitools				0
-app-crypt/gnupg-pkcs11-scd		0
 app-crypt/heimdal				5       (bug 562374)
 app-crypt/johntheripper			2
 app-crypt/keynote				0
