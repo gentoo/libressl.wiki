@@ -138,7 +138,6 @@ gnustep-base/gnustep-base		2
 gnustep-libs/pantomime			1
 kde-apps/kopete					5
 mail-client/cone				0
-mail-filter/opendkim			1
 mail-mta/qmail-ldap				5
 media-libs/openimageio			2
 media-plugins/vdr-vdrmanager	0
