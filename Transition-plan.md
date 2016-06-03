@@ -41,22 +41,6 @@ The trailing number represents the packages reverse dependencies and gives a rou
 
 ```
 app-crypt/heimdal				5       (bug 562374)
-app-crypt/johntheripper			2
-app-crypt/keynote				0
-app-crypt/openssl-tpm-engine	0
-app-crypt/ophcrack				0
-app-crypt/osslsigncode			0
-app-crypt/pesign				0
-app-crypt/pkcs11-dump			0
-app-crypt/qca-ossl				2
-app-crypt/sbsigntool			1
-app-crypt/sign					0
-app-crypt/simple-tpm-pk11		0
-app-crypt/tc-play				0
-app-crypt/tinyca				0
-app-crypt/tpm-emulator			0
-app-crypt/tpm-tools				2
-app-crypt/xca					0
 app-emulation/crossover-bin		0
 app-emulation/ganeti			3
 app-emulation/open-vm-tools		0
