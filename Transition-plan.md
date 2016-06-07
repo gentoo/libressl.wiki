@@ -233,10 +233,6 @@ net-libs/rb_libtorrent			6
 net-libs/sofia-sip				3
 net-libs/wvstreams				1
 net-libs/xrootd					1
-net-mail/asmail					0
-net-mail/bincimap				0
-net-mail/courier-imap			1
-net-mail/cyrus-imap-admin		0
 net-mail/cyrus-imapd			0
 net-mail/dbmail					0
 net-mail/fdm					0
