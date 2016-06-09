@@ -178,7 +178,6 @@ net-ftp/frox					0
 net-ftp/ftp						1
 net-ftp/gftp					0
 net-ftp/gproftpd				0
-net-ftp/lftp					0
 net-ftp/netkit-ftpd				0
 net-ftp/proftpd					1
 net-ftp/pure-ftpd				0
