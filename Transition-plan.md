@@ -80,14 +80,8 @@ dev-lang/parrot					2
 dev-lang/rubinius				1
 dev-lang/swi-prolog				3
 dev-libs/Ice					1      (bug 562122)
-dev-libs/ucommon				2
 dev-libs/xmlsec					2
-dev-libs/xml-security-c			1
-dev-libs/yaz					3
-dev-lua/lua-openssl			    0
 dev-lua/luarocks				0
-dev-lua/luasec					1
-dev-lua/luvit					0
 dev-ml/ocaml-ssl				4
 dev-python/pypy-bin				1
 dev-qt/qtnetwork				95      (bug 562050)
