@@ -79,18 +79,7 @@ dev-java/tomcat-native			0
 dev-lang/parrot					2
 dev-lang/rubinius				1
 dev-lang/swi-prolog				3
-dev-libs/ace					2
 dev-libs/Ice					1      (bug 562122)
-dev-libs/libmowgli				5
-dev-libs/libp11					2
-dev-libs/libsecp256k1			3
-dev-libs/libxr					0
-dev-libs/mongo-c-driver			2
-dev-libs/mongo-cxx-driver		0
-dev-libs/opencryptoki			2
-dev-libs/opensc					1
-dev-libs/skyutils				1
-dev-libs/tntnet					1
 dev-libs/ucommon				2
 dev-libs/xmlsec					2
 dev-libs/xml-security-c			1
