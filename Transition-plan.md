@@ -149,7 +149,6 @@ net-ftp/netkit-ftpd				0
 net-ftp/proftpd					1
 net-ftp/pure-ftpd				0
 net-ftp/tlswrap					0
-net-ftp/vsftpd					1
 net-ftp/yafc					0
 net-im/ayttm					0
 net-im/bitlbee					1
@@ -220,7 +219,6 @@ net-misc/elliptics				0
 net-misc/elliptics-eblob		1
 net-misc/gogoc					0
 net-misc/guacamole-server		1
-net-misc/icecast				1
 net-misc/ipv6calc				0
 net-misc/italc					0
 net-misc/kumofs					0
