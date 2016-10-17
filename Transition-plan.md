@@ -251,7 +251,6 @@ net-misc/tinc					0
 net-misc/tlsdate				0
 net-misc/tn5250					0
 net-misc/uftp					0
-net-misc/vde					2
 net-misc/vmpsd					0
 net-misc/vpnc					3
 net-misc/vtun					0
@@ -309,7 +308,6 @@ sci-electronics/eagle			0
 sci-mathematics/rstudio			0
 sci-misc/boinc					0
 sci-physics/root				6
-sys-apps/ipmitool				0
 sys-apps/ipmiutil				0
 sys-apps/nca					0
 sys-apps/pacman					0
