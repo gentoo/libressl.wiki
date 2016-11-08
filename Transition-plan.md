@@ -33,7 +33,6 @@ RDEPEND="
 ## Eclasses not converted yet
 ```
 bitcoincore.eclass
-ssl-cert.eclass
 ```
 
 ## Packages not converted yet
