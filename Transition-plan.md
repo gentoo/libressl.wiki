@@ -87,9 +87,7 @@ dev-python/pypy-bin				1
 dev-qt/qtnetwork				95      (bug 562050)
 dev-ruby/eventmachine			4
 dev-ruby/ruby-ldap				2
-dev-scheme/bigloo				2
 dev-tcltk/tls					4
-dev-util/android-tools			0
 dev-util/bunny					0
 dev-util/csup					0
 dev-util/radare2				0
@@ -101,7 +99,6 @@ games-mud/crystal				0
 games-mud/tf					0
 games-puzzle/meandmyshadow		0
 gnome-extra/libgda				4
-gnustep-base/gnustep-base		2
 gnustep-libs/pantomime			1
 kde-apps/kopete					5
 mail-client/cone				0
@@ -125,33 +122,20 @@ net-analyzer/ntop				0
 net-analyzer/pchar				0
 net-analyzer/postal				0
 net-analyzer/ssldump			0
-net-analyzer/sslscan			0
 net-analyzer/sslsniff			0
 net-analyzer/tcpflow			1
 net-analyzer/thc-ipv6			0
 net-dialup/accel-ppp			0
 net-dialup/freeradius			1
-net-dns/bind					0      (bug 563362)
 net-dns/dnssec-root				2
 net-dns/dnssec-validator		3
-net-dns/knot					0
 net-dns/mydns					0
 net-dns/namecoind				0
 net-dns/namecoin-qt				0
-net-dns/unbound					5
 net-fs/cvmfs					0
 net-fs/netatalk					0
-net-ftp/frox					0
-net-ftp/ftp						1
-net-ftp/gftp					0
 net-ftp/gproftpd				0
-net-ftp/netkit-ftpd				0
-net-ftp/proftpd					1
-net-ftp/pure-ftpd				0
-net-ftp/tlswrap					0
-net-ftp/yafc					0
 net-im/ayttm					0
-net-im/bitlbee					1
 net-im/centerim					0
 net-im/climm					0
 net-im/ejabberd					1
@@ -179,7 +163,6 @@ net-irc/shadowircd				0
 net-irc/ultimate				0
 net-irc/unrealircd				0
 net-irc/xaric					0
-net-libs/c-client				3
 net-libs/libbt					0
 net-libs/libetpan				3
 net-libs/libeXosip				1
@@ -188,13 +171,11 @@ net-libs/libircclient			4
 net-libs/liboauth				4
 net-libs/libopkele				1
 net-libs/libsrtp				5
-net-libs/libtorrent				1
 net-libs/libyahoo2				1
 net-libs/libzrtpcpp				2
 net-libs/netembryo				0
 net-libs/ortp					5
 net-libs/osptoolkit				1
-net-libs/rb_libtorrent			6
 net-libs/sofia-sip				3
 net-libs/wvstreams				1
 net-libs/xrootd					1
@@ -227,10 +208,7 @@ net-misc/mdidentd				0
 net-misc/megatools				0
 net-misc/mico					0
 net-misc/mulk					0
-net-misc/ntp					4
 net-misc/omniORB				0
-net-misc/openntpd				2
-net-misc/openvpn				3
 net-misc/openvswitch			2
 net-misc/pavuk					0
 net-misc/pen					0
@@ -285,7 +263,6 @@ net-p2p/wire					0
 net-print/gtklp					0
 net-print/hplip					0
 net-print/lprng					2
-net-proxy/haproxy				1
 net-proxy/ratproxy				0
 net-proxy/ufdbguard				0
 net-voip/gnugk					0
@@ -338,7 +315,6 @@ sys-freebsd/freebsd-usbin		4
 sys-fs/diskdev_cmds				1
 sys-fs/dmg2img					0
 sys-fs/ecryptfs-utils			0
-sys-fs/encfs					2
 sys-fs/lessfs					0
 sys-fs/s3backer					0
 sys-fs/s3fs						0
@@ -353,7 +329,6 @@ www-client/jd					0
 www-misc/litmus					0
 www-misc/zoneminder				0
 www-plugins/gnash				0
-www-servers/nginx				5      (bug 563358)
 x11-misc/macopix				0
 x11-plugins/pidgin-sipe			1
 ```
