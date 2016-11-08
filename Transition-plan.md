@@ -70,7 +70,6 @@ dev-db/sqlcipher				2
 dev-java/tomcat-native			0
 dev-lang/parrot					2
 dev-lang/rubinius				1
-dev-libs/Ice					1      (bug 562122)
 dev-libs/xmlsec					2
 dev-lua/luarocks				0
 dev-ml/ocaml-ssl				4
