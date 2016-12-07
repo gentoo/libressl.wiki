@@ -66,7 +66,6 @@ dev-db/libzdb					1
 dev-db/mysql-connector-c++		2
 dev-db/pgpool2					0
 dev-db/psqlodbc					0
-dev-db/sqlcipher				2
 dev-java/tomcat-native			0
 dev-lang/parrot					2
 dev-lang/rubinius				1
