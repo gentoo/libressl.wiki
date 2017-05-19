@@ -56,7 +56,6 @@ app-mobilephone/kannel-sqlbox	0
 app-office/odeskteam			0
 app-office/QtBitcoinTrader		0
 app-pda/libimobiledevice		7
-app-portage/deltup				1
 app-shells/rrs					0
 app-text/htmldoc				4
 dev-cpp/asio					5
@@ -105,7 +104,6 @@ media-video/aacskeys			0
 media-video/gpac				4
 net-analyzer/nikto				0
 net-analyzer/nrpe				1
-net-analyzer/ntop				0
 net-analyzer/pchar				0
 net-analyzer/postal				0
 net-analyzer/ssldump			0
