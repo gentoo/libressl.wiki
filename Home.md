@@ -27,6 +27,7 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * dev-lua/luvit-9999 - seems to work
 * dev-perl/Net-SSLeay-1.650 - seems to work
 * dev-python/pyopenssl-0.13.1 - seems to work, [compiler warnings](https://gist.github.com/hasufell/3301d5e70cd82dd7ad3c)
+* dev-python/pypy3-5.7.1-r2 - [fails to build], upstream will not work on a fix, see https://bugs.gentoo.org/show_bug.cgi?id=619648
 * dev-qt/qtcore-4.8.5-r1 - seems to work
 * dev-vcs/git-2.0.0-r1 - seems to work
 * games-puzzle/meandmyshadow-0.4 - seems to work
@@ -44,7 +45,7 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * net-dns/bind-tools-9.9.4 - seems to work
 * net-im/jabberd2-2.3.2 - seems to work
 * net-irc/hexchat-9999 - seems to work
-* net-libs/gloox-1.0.9 [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb), [ticket](http://bugs.camaya.net/ticket/?id=245)
+* net-libs/gloox-1.0.9 - [fails to build](https://gist.github.com/hasufell/c34a55cc87b353c290fb), [ticket](http://bugs.camaya.net/ticket/?id=245)
 * net-libs/libssh-0.6.4 - seems to work
 * net-libs/libssh2-1.4.3 - seems to work
 * net-libs/libvncserver-0.9.9-r1 - seems to work
