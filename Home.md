@@ -56,7 +56,7 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * net-misc/openconnect-5.99-r1 - seems to work
 * net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
 * net-misc/openvpn-2.3.4-r1 - seems to work
-* net-misc/tor-0.2.5.5_alpha - [fails to build] (https://gist.github.com/hasufell/efe7695ebde15bf060fe)
+* net-misc/tor-0.2.5.5_alpha - [fails to build](https://gist.github.com/hasufell/efe7695ebde15bf060fe)
 * net-misc/wget-1.14 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
 * net-nds/openldap-2.4.35-r1 - seems to work
 * net-p2p/bitcoin-qt - seems to work, but is dangerous (LibreSSL has not been audited for consensus compatibility)
