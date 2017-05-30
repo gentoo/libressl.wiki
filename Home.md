@@ -24,7 +24,6 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * dev-libs/libevent-2.0.21 - seems to work
 * dev-libs/libgit2-0.20.0-r1 - seems to work
 * dev-libs/poco-1.4.6_p1 - seems to work
-* dev-libs/poco-1.7.6[apache] - [fails to build](https://gist.github.com/591d737a8d8bf3e4fe11be8eaf67a150)
 * dev-lua/luvit-9999 - seems to work
 * dev-perl/Net-SSLeay-1.650 - seems to work
 * dev-python/pyopenssl-0.13.1 - seems to work, [compiler warnings](https://gist.github.com/hasufell/3301d5e70cd82dd7ad3c)
