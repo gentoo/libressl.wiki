@@ -58,6 +58,7 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * net-misc/tor-0.2.5.5_alpha - [fails to build](https://gist.github.com/hasufell/efe7695ebde15bf060fe)
 * net-misc/wget-1.14 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
 * net-nds/openldap-2.4.35-r1 - seems to work
+* net-nds/openldap-2.4.44 - [with patch](https://bugs.gentoo.org/show_bug.cgi?id=620854)
 * net-p2p/bitcoin-qt - seems to work, but is dangerous (LibreSSL has not been audited for consensus compatibility)
 * net-p2p/bitcoind - seems to work, but is dangerous (LibreSSL has not been audited for consensus compatibility)
 * net-p2p/retroshare-0.5.5c - seems to work
