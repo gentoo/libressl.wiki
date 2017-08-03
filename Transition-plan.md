@@ -240,6 +240,7 @@ net-wireless/pyrit				2
 net-wireless/wepattack			0
 net-wireless/wepdecrypt			0
 sci-electronics/eagle			0
+sci-mathematics/octave			2
 sci-mathematics/rstudio			0
 sci-physics/root				6
 sys-apps/ipmiutil				0
