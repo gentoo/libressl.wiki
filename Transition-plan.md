@@ -79,7 +79,7 @@ dev-util/csup					0
 dev-util/radare2				0
 dev-util/skipfish				0
 dev-vcs/fossil					1
-games-action/swordandsworcery	0
+games-action/swordandsorcery	0
 games-mud/circlemud				0
 games-mud/crystal				0
 games-mud/tf					0
