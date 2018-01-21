@@ -247,7 +247,7 @@ sys-apps/ipmiutil                 0
 sys-apps/nca                      0
 sys-apps/pacman                   0
 sys-apps/qingy                    1
-sys-apps/ucspi-ssl                2
+sys-apps/ucspi-ssl                2 (bug 645252)
 sys-auth/munge                    2
 sys-auth/nss_ldap                 0
 sys-auth/otpcalc                  0
