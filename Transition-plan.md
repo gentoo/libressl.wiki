@@ -150,6 +150,7 @@ net-libs/libircclient             4
 net-libs/liboauth                 4
 net-libs/libsrtp                  5
 net-libs/libyahoo2                1
+net-libs/nodejs                   1
 net-libs/netembryo                0
 net-libs/osptoolkit               1
 net-libs/sofia-sip                3
