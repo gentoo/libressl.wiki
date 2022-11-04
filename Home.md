@@ -11,7 +11,9 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * app-emulation/virtualbox-4.3.12 - seems to work
 * app-forensics/afflib-3.7.4 - [fails to build](https://gist.github.com/hasufell/7ccce0de54ed151f1e65)
 * app-office/libreoffice-4.2.5.2 - seems to work
-* dev-db/mysql-5.1.70 - seems to work
+* dev-db/mariadb[-yassl] - *fails to build*
+* dev-db/mongodb[ssl] - *fails to build*
+* dev-db/mysql-5.1.70 - *fails to build*
 * dev-db/postgresql-base-9.3.3 - seems to work
 * dev-games/libggz-0.0.14.1 - seems to work
 * dev-lang/erlang-15.2.3.1 - seems to work
@@ -21,6 +23,7 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * dev-lang/python-3.4.1 - [fails to build](https://gist.github.com/hasufell/d5cbe77899d2a79f9cd6)
 * dev-lang/ruby-1.9.3_p484 - [fails to build](https://gist.github.com/hasufell/b1c6a3554150dcb1f287)
 * dev-lang/ruby-2.0.0_p353:2.0 - [fails to build](https://gist.github.com/hasufell/8d3b49fe1e87d043fc3e)
+* dev-lang/swi-prolog[ssl] - *fails to build*
 * dev-libs/libevent-2.0.21 - seems to work
 * dev-libs/libgit2-0.20.0-r1 - seems to work
 * dev-libs/poco-1.4.6_p1 - seems to work
@@ -50,13 +53,15 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * net-libs/libssh2-1.4.3 - seems to work
 * net-libs/libvncserver-0.9.9-r1 - seems to work
 * net-libs/neon-0.30.0 - seems to work
+* net-libs/nodejs - *builds with bundled openssl*
 * net-libs/serf-1.3.4 - seems to work
 * net-misc/iputils-20121221 - seems to work
 * net-misc/openconnect-5.99-r1 - seems to work
-* net-misc/openssh-6.6.1_p1 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/openssh/files/openssh-arc4random.diff)
+* net-misc/openssh-6.6.1_p1 - seems to work
 * net-misc/openvpn-2.3.4-r1 - seems to work
+* net-misc/socat - *fails to build*
 * net-misc/tor-0.2.5.5_alpha - [fails to build](https://gist.github.com/hasufell/efe7695ebde15bf060fe)
-* net-misc/wget-1.14 - [with patch](https://github.com/gentoo/libressl/blob/master/net-misc/wget/files/wget-1.14-libressl.patch)
+* net-misc/wget-1.14 - seems to work
 * net-nds/openldap-2.4.35-r1 - seems to work
 * net-nds/openldap-2.4.44 - [with patch](https://bugs.gentoo.org/show_bug.cgi?id=620854)
 * net-p2p/bitcoin-qt - seems to work, but is dangerous (LibreSSL has not been audited for consensus compatibility)
@@ -67,13 +72,13 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * sys-lib/uclibc - Works with latest git/HEAD but not 0.9.33.2
 * sys-lib/musl - Works with release >=musl-1.1.4.
 * www-client/dillo-3.0.4 - seems to work
-* www-client/elinks-0.12_pre6 - [fails to build](https://gist.github.com/hasufell/3294808e2692091c3b2a)
+* www-client/elinks-0.12_pre6 - seems to work
 * www-client/httrack-3.48.13 - [fails to build](https://gist.github.com/hasufell/6460e61fdb6519b5c6df)
 * www-client/jd-2.8.5_p120826 - seems to work
-* www-client/links-2.8-r1 - [fails to build](https://gist.github.com/hasufell/2bbcb9705104c35e1149)
+* www-client/links-2.8-r1 - seems to work
 * www-client/lynx-2.8.8_p2 - seems to work
 * www-client/qupzilla-1.6.6 - seems to work
-* www-client/w3m-0.5.3-r5 - [fails to build](https://gist.github.com/hasufell/79d7b46da5b247be7a1f)
+* www-client/w3m-0.5.3-r5 - seems to work
 * www-client/w3mmee-0.3.2_p24-r7 - [fails to build](https://gist.github.com/hasufell/c41ec8ab63965f295c25)
 * www-servers/apache-2.2.27 - [fails to build](https://gist.github.com/hasufell/f89d511e6ea6e8971940)
 * www-servers/lighttpd-1.4.35 - works (tested using SSL/TLS)
