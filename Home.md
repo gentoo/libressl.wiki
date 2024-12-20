@@ -9,6 +9,7 @@ Some of these may be outdated. Please fix it if you find incorrect information.
 * app-crypt/mit-krb5-1.11.4 - [fails to build](https://gist.github.com/hasufell/98f17e202cb835a898bd)
 * app-crypt/qca-ossl-2.0.0_beta3-r2 - [with patch](https://github.com/gentoo/libressl/blob/master/app-crypt/qca-ossl/files/qca-ossl-2.0.0_beta3-libressl.patch)
 * app-emulation/virtualbox-4.3.12 - seems to work
+* app-emulation/virtualbox-7.0.20 - *fails to build*
 * app-forensics/afflib-3.7.4 - [fails to build](https://gist.github.com/hasufell/7ccce0de54ed151f1e65)
 * app-office/libreoffice-4.2.5.2 - seems to work
 * dev-db/mariadb[-yassl] - *fails to build*
